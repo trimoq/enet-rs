@@ -23,8 +23,11 @@ exclude = [
 maintenance = { status = "passively-maintained" }
 
 [dependencies]
-enet-sys = "1.0.0"
 thiserror = "1.0.30"
+
+[dependencies.enet-sys]
+version = "1.0.3"
+path = "../enet-sys"
 
 [dev-dependencies]
 anyhow = "1.0.56"
